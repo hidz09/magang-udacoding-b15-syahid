@@ -1,0 +1,15 @@
+{
+    "name": "zikri/belajar-oop",
+    "description": "Belajar Namespace dan Autoload PHP",
+    "autoload": {
+        "psr-4": {
+            "Zikri\\BelajarOop\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Syahid al zikri"
+        }
+    ],
+    "require": {}
+}

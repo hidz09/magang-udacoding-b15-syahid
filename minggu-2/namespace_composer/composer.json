@@ -1,0 +1,9 @@
+{
+    "name": "zikri/belajar-oop",
+    "description": "Belajar Namespace dan Autoload PHP",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
